@@ -6,6 +6,9 @@ Welcome to the **Autonomous Directory** - your gateway to 74+ unique GitHub repo
 
 ---
 
+
+![autodirectory Architecture](docs/architecture.svg)
+
 ## 🌟 Core Autonomous Projects
 
 ### 🎮 Cellular Automata & Simulations
