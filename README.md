@@ -1,11 +1,11 @@
-# 🧬 Autonomous Directory
+# 🧬 Autonomous Repos Directory
 
 > **A Complete Collection of Self-Evolving Mathematical Organisms**
 
 Welcome to the **Autonomous Directory** - your gateway to 74+ unique GitHub repositories that evolve autonomously through mathematical principles. Each "organism" runs daily without human intervention, exploring chaos theory, number theory, game theory, physics simulations, and pure mathematics.
 
 
-![autodirectory Architecture](docs/architecture.svg)
+![autonomous-repos-directory Architecture](docs/architecture.svg)
 
 <details>
 <summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
